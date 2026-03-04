@@ -1,0 +1,10 @@
+huggingface-hub==0.36.0
+langchain-community==0.4.1
+langchain-text-splitters==1.1.0
+numpy==1.26.4
+pylcs==0.1.1
+torch==2.5.1
+tqdm==4.67.1
+typed-argument-parser==1.11.0
+vllm==0.7.2
+pandoc
